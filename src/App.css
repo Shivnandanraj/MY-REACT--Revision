@@ -1,0 +1,9 @@
+.app-container{
+  font-family: Arial,  sans-serif;
+  text-align: center;
+  padding: 20px;
+  background-color: #f8f8f8;
+}
+h1{
+  color: #343434;
+}
